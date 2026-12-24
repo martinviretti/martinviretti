@@ -1,6 +1,6 @@
 ## Hola, soy Martín Viretti
 
-Trabajo en **seguridad de la información** y me estoy orientando a **GRC** (gobierno, riesgo y cumplimiento), con foco en industrias reguladas como la banca. Mi especialidad es el cruce con la **IA**: usarla para hacer el trabajo de GRC más rápido y trazable (evaluar proveedores, ordenar controles y evidencia, investigar con fuentes verificables) y ayudar a que las organizaciones la adopten con buen gobierno y criterio sobre los datos.
+Trabajo en **GRC de seguridad de la información** (gobierno, riesgo y cumplimiento) en banca, desde la segunda línea: definimos el criterio de los controles de seguridad, los evaluamos y hacemos su seguimiento, incluidos los de los proveedores. Mi especialidad es el cruce con la **IA**: usarla para hacer el trabajo de GRC más rápido y trazable (evaluar proveedores, ordenar controles y evidencia, investigar con fuentes verificables) y ayudar a que las organizaciones la adopten con buen gobierno y criterio sobre los datos.
 
 Para eso construyo herramientas propias con IA generativa: agentes, RAG, voz a texto local y automatización con Claude Code.
 
