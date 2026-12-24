@@ -1,6 +1,8 @@
 ## Hola, soy Martín Viretti
 
-Trabajo en **ciberseguridad** (protección de datos / DLP) y construyo herramientas con **IA generativa**: agentes, RAG, voz a texto local y automatización con Claude Code. Me interesa el cruce entre los dos mundos: usar IA de forma útil, verificable y con buen criterio sobre los datos.
+Trabajo en **seguridad de la información** y me estoy orientando a **GRC** (gobierno, riesgo y cumplimiento), con foco en industrias reguladas como la banca. Mi especialidad es el cruce con la **IA**: usarla para hacer el trabajo de GRC más rápido y trazable (evaluar proveedores, ordenar controles y evidencia, investigar con fuentes verificables) y ayudar a que las organizaciones la adopten con buen gobierno y criterio sobre los datos.
+
+Para eso construyo herramientas propias con IA generativa: agentes, RAG, voz a texto local y automatización con Claude Code.
 
 Buenos Aires, Argentina.
 
@@ -17,5 +19,5 @@ Buenos Aires, Argentina.
 ### Cómo trabajo
 
 - **Privacidad primero:** proceso local cuando se puede (voz, documentos) y datos personales fuera del repositorio.
-- **Verificable:** cada proyecto tiene pruebas, y en research cada afirmación se rastrea hasta su fuente.
+- **Verificable:** cada proyecto tiene pruebas, y en research cada afirmación se rastrea hasta su fuente, como la evidencia de un control.
 - **Documentado:** diagramas de arquitectura y READMEs pensados para que otro lo entienda y lo use.
